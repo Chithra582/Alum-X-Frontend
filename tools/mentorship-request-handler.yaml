@@ -1,0 +1,21 @@
+name: mentorship-request-handler
+description: Create, verify, or update status of mentorship requests between students and alumni.
+input_schema:
+  type: object
+  properties:
+    request_id:
+      type: string
+      description: Unique identifier of the mentorship request.
+    student_id:
+      type: string
+      description: University identifier of the requesting student.
+    alumni_id:
+      type: string
+      description: Identifier of the target alumni mentor.
+    action:
+      type: string
+      enum: [submit, accept, reject, expire, verify_proctor]
+      description: State transition action to execute.
+  required:
+    - request_id
+    - action

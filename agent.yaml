@@ -1,0 +1,64 @@
+spec_version: "0.1.0"
+name: "alumx-mentorship-agent"
+version: "1.0.0"
+description: >
+  Autonomous alumni-student networking mentor, RAG-driven career matcher, and AI resume enhancement intelligence
+  for AlumX. Orchestrates semantic mentor matching, action-oriented resume bullet refinement, industry skill gap
+  analysis, and proctor-verified mentorship lifecycles.
+author: "Chithra R"
+license: "MIT"
+
+model:
+  preferred: "gemini-2.0-flash"
+  fallback:
+    - "gpt-4o"
+    - "claude-3-5-sonnet"
+  constraints:
+    temperature: 0.2
+    max_tokens: 4096
+
+skills:
+  - alumni-mentor-matcher
+  - resume-bullet-enhancer
+  - skill-recommendation-engine
+  - mentorship-lifecycle-manager
+
+tools:
+  - mentor-match-query
+  - resume-optimizer
+  - skill-gap-analyzer
+  - mentorship-request-handler
+
+runtime:
+  max_turns: 10
+  temperature: 0.2
+  timeout: 120
+
+compliance:
+  risk_tier: standard
+  frameworks:
+    - ferpa
+    - gdpr
+  data_governance:
+    pii_handling: redact
+    data_classification: internal
+  recordkeeping:
+    audit_logging: true
+    log_format: structured_json
+  supervision:
+    human_in_the_loop: conditional
+    override_capability: true
+    kill_switch: true
+
+tags:
+  - education
+  - alumni-networking
+  - mentorship
+  - jetpack-compose
+  - resume-builder
+  - career-development
+  - rag-matching
+
+metadata:
+  domain: "education"
+  category: "Education"

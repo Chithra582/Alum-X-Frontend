@@ -1,0 +1,18 @@
+name: resume-optimizer
+description: Enhance draft resume bullet points using action verbs and quantified impact metrics.
+input_schema:
+  type: object
+  properties:
+    draft_bullet:
+      type: string
+      description: Raw project or experience description written by the student.
+    target_role:
+      type: string
+      description: Target internship or job role being applied for.
+    action:
+      type: string
+      enum: [quantify_impact, polish_verb, ATS_align]
+      description: Specific enhancement focus for the bullet point.
+  required:
+    - draft_bullet
+    - target_role

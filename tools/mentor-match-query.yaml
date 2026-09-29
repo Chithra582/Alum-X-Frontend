@@ -1,0 +1,19 @@
+name: mentor-match-query
+description: Search alumni profiles by skill vectors, graduation year, industry, and availability.
+input_schema:
+  type: object
+  properties:
+    student_skills:
+      type: array
+      items:
+        type: string
+      description: List of skills currently possessed or being learned by the student.
+    target_industry:
+      type: string
+      description: Desired career industry (e.g. Fintech, Cloud Infrastructure, Mobile, AI/ML).
+    career_interest:
+      type: string
+      description: Specific role interest (e.g. Android Engineer, Backend Developer).
+  required:
+    - student_skills
+    - target_industry

@@ -1,0 +1,16 @@
+name: skill-gap-analyzer
+description: Identify missing skills between student profile and target alumni career path.
+input_schema:
+  type: object
+  properties:
+    student_skills:
+      type: array
+      items:
+        type: string
+      description: Skills present in the student's current profile.
+    alumni_role:
+      type: string
+      description: Target professional role to compare against.
+  required:
+    - student_skills
+    - alumni_role
